@@ -3,14 +3,18 @@
 > To err is human, but to really foul things up you need a computer.    
 Paul R. Ehrlich  
 
-**Current and ongoing projects:**
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
+In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here. This page is under construction and is updated irregularly.
 
-***
+**Ongoing projects:**
+| Project Name | Publication | Experiment | Data | 
+|--------------|-----|------------|------|
+| X | X |  X | X|
+|      X        |  X   |         X   |   X   |
+|    X          |  X   |        X    |   X   |
 
 **Finished projects:**
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
+| Project Name | Publication | Experiment | Data | 
+|--------------|-----|------------|------|
+| Contextual Cueing in Virtual Reality | doi: 10.3390/brainsci10070446 | https://github.com/nimarek/Contextual-Cueing-Unity |  X |
+|      X        |  X   |         X   |   X   |
+|    X          |  X   |        X    |   X   |
