@@ -1,14 +1,16 @@
 ## Welcome to the Lab-Organization wiki!
 
 > To err is human, but to really foul things up you need a computer.    
-Paul R. Ehrlich
+Paul R. Ehrlich  
 
-**Current and ongoing projects: **
+**Current and ongoing projects:**
 * Lorem ipsum
 * Lorem ipsum
 * Lorem ipsum
 
-**Finished projects: **
+***
+
+**Finished projects:**
 * Lorem ipsum
 * Lorem ipsum
 * Lorem ipsum
