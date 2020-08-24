@@ -5,7 +5,9 @@ Paul R. Ehrlich
 
 In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here.The code base of your experiments can be maintained here as a repository and be published on release. This page is under construction and is updated irregularly.
 
-If you are looking for to tutorials and infos on Medusa check out: https://docs.ipsymd.de/medusa/
+**Medusa**
+- If you are looking for to tutorials and general information on Medusa check out: https://docs.ipsymd.de/medusa/
+- If you want to use BIDS and / or fMRIPrep, see: 
 
 **Ongoing projects:**
 | Project Name | People Involved | Code & DataRepository |
