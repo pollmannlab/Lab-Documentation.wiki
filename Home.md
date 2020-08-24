@@ -6,11 +6,11 @@ Paul R. Ehrlich
 In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here. This page is under construction and is updated irregularly.
 
 **Ongoing projects:**
-| Project Name | Publication | Experiment | Data | 
+| Project Name | People Involved | Experiment |
 |--------------|-----|------------|------|
-| X | X |  X | X|
-|      X        |  X   |         X   |   X   |
-|    X          |  X   |        X    |   X   |
+| X | X |  X |
+|      X        |  X   |         X   |
+|    X          |  X   |        X    |
 
 **Finished projects:**
 | Project Name | Publication | Experiment | Data | 
