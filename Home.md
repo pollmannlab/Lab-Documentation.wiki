@@ -7,7 +7,7 @@ In this Wiki you will find an overview of the available equipment and the corres
 
 **Ongoing projects:**
 | Project Name | People Involved | Experiment |
-|--------------|-----|------------|------|
+|--------------|-----|------------|
 | X | X |  X |
 |      X        |  X   |         X   |
 |    X          |  X   |        X    |
