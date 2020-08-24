@@ -1,9 +1,11 @@
-## Welcome to the Lab-Organization wiki!
+## Welcome to the Pollmanlab-Organization wiki!
 
 > To err is human, but to really foul things up you need a computer.    
 Paul R. Ehrlich  
 
 In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here.The code base of your experiments can be maintained here as a repository and be published on release. This page is under construction and is updated irregularly.
+
+If you are looking for to tutorials and infos on Medusa check out: https://docs.ipsymd.de/medusa/
 
 **Ongoing projects:**
 | Project Name | People Involved | Code & DataRepository |
