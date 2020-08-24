@@ -3,18 +3,18 @@
 > To err is human, but to really foul things up you need a computer.    
 Paul R. Ehrlich  
 
-In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here. This page is under construction and is updated irregularly.
+In this Wiki you will find an overview of the available equipment and the corresponding technical specifications. Tutorials and links to ongoing and completed projects can also be found here.The code base of your experiments can be maintained here as a repository and be published on release. This page is under construction and is updated irregularly.
 
 **Ongoing projects:**
-| Project Name | People Involved | Experiment |
+| Project Name | People Involved | Code & DataRepository |
 |--------------|-----|------------|
 | X | X |  X |
 |      X        |  X   |         X   |
 |    X          |  X   |        X    |
 
 **Finished projects:**
-| Project Name | Publication | Experiment | Data | 
-|--------------|-----|------------|------|
-| Contextual Cueing in Virtual Reality | doi: 10.3390/brainsci10070446 | https://github.com/nimarek/Contextual-Cueing-Unity |  X |
-|      X        |  X   |         X   |   X   |
-|    X          |  X   |        X    |   X   |
+| Project Name | Publication | Code & DataRepository |
+|--------------|-----|------------|
+| Contextual Cueing in Virtual Reality | doi: 10.3390/brainsci10070446 | https://github.com/nimarek/Contextual-Cueing-Unity |
+|      X        |  X   |         X   | 
+|    X          |  X   |        X    |
